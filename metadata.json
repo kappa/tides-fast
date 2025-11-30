@@ -1,0 +1,7 @@
+{
+  "name": "TideWatch AI",
+  "description": "Real-time tide forecasts and supertide predictions using AI-powered search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
